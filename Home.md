@@ -38,7 +38,7 @@ You have to select a install folder for those mod manually by right clicking it 
 ![](http://www.services.mactee.de/ksp/pics/KSP_MA_aOS-Select_New_Destination.png)  
   
 This dialog will pop up to chose a new destination:  
-![](http://www.services.mactee.de/ksp/pics/KSP_MA_aOS-Select_New_Destination2.png)  
+![](http://www.services.mactee.de/ksp/pics/KSP_MA_aOS-Select_Destination_Dialog.png)  
   
   
 ### Install a mod:  
