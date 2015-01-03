@@ -9,7 +9,7 @@ KSP MA provides for almost all controls a ToolTip, try to hover over a button if
 After you have started KSP MA aOS the first time and you have selected a KSP install folder and a language, KSP MA is ready to use. Follow the steps below to add and install a mod:
   
 ### Additional KSP paths:
-You can add additional KSP install folders (if you have more then one) via Option Tab -> Path Tab.
+You can add additional KSP install folders (if you have more then one) via Option Tab -> Path Tab.  
 ![](http://www.services.mactee.de/ksp/pics/KSP_MA_aOS-Additional_KSP_Paths.png)
   
 ### Add a mod:
