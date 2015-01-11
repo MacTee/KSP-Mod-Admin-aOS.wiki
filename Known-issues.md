@@ -12,7 +12,7 @@ d. Repeat the process with all DLLs.
   
 ***
   
-* **Problem**: (LINUX) When I try to add a mod via URL from GitHub or other sites that uses https I get the following error: `"_Error getting response stream (Write: The authentication or decryption has failed.)..._"`  
+* **Problem**: (LINUX) When I try to add a mod via URL from GitHub or other sites that uses https I get the following error: _`"Error getting response stream (Write: The authentication or decryption has failed.)..."`_  
 This occures cause of missing trusted certificates for https connections. Mono doesn't trust any https connection by default.  
 **Solution**: To solve this you could import the default certificates from mozilla (used for FireFox browser)
 by run `mozroots --sync --import` in your terminal.    
