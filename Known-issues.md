@@ -8,9 +8,10 @@ b. Chose properties
 c. Click "Unblock" and ok  
 ![](http://www.services.mactee.de/ksp/pics/File_Property_Dialog.png)  
 d. Repeat the process with all DLLs.  
-**Reference:** [StackOverflow article](http://stackoverflow.com/questions/15238714/net-local-assembly-load-failed-with-cas-policy).
-
-
+**Reference:** [StackOverflow article](http://stackoverflow.com/questions/15238714/net-local-assembly-load-failed-with-cas-policy).  
+  
+***
+  
 * **Problem**: (LINUX) When I try to add a mod via URL from GitHub or other sites that uses https I get the following error: "_Error getting response stream (Write: The authentication or decryption has failed.)..._"  
 This occures cause of missing trusted certificates for https connections. Mono doesn't trust any https connection by default.  
 **Solution**: To solve this you could import the default certificates from mozilla (used for FireFox browser)
