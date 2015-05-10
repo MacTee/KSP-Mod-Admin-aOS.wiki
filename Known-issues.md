@@ -2,7 +2,7 @@
 * **Problem**: After i start KSP MA i get the following error message:  
 _`"Unexpected runtime error: "An attempt was made to load an assembly from a network location which would have caused the assembly to be sandboxed...""`_  
 **Solution**: This happens when windows has flaged the files of KSP MA as a web download.  
-You have to allow access to the following files _`HtmlAgilityPack.dll`, `KerbalStuffReadOnly.dll`, `KSPModAdmin.Core.dll`, `Newtonsoft.Json.dll`, `SharpCompress.dll`_ and _`plugins/KSPModAdmin.Translation.Plugin.dll`_ manualy by  
+You have to allow access to the following files _`HtmlAgilityPack.dll`, `KSPModAdmin.Core.dll`, `Newtonsoft.Json.dll`, `SharpCompress.dll`_ and _`plugins/KSPModAdmin.Translation.Plugin.dll`_ manualy by  
 a. Right click the dll  
 b. Chose properties  
 c. Click "Unblock" and ok  
