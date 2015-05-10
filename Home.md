@@ -1,6 +1,6 @@
 # Welcome to KSP Mod Admin aOS ![](http://www.services.mactee.de/ksp/pics/KMA2_128.png)
 KSP Mod Admin aOS is a mod managing tool for KSP on any OS.
-It provides simple mod managing (adding, deleting, installing, partial install and update) to organize and keep your mod collection up to date.
+It provides simple and fast mod managing and keeps your mod collection up to date.
   
 **General info:**
 KSP MA provides for almost all controls a ToolTip, try to hover over a button if its use isn't obvious. 
