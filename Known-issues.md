@@ -17,4 +17,9 @@ This occures cause of missing trusted certificates for https connections. Mono d
 **Solution**: To solve this you could import the default certificates from mozilla (used for FireFox browser)
 by run `mozroots --sync --import` in your terminal.    
 **Reference:** [Mono Project FAQ - Security](http://www.mono-project.com/docs/faq/security/)  
-`("... Use the mozroots.exe tool (included in Mono 1.1.10 and later) to download and install all Mozilla’s root certificates (i.e. the ones used in FireFox and other Mozilla’s softwares). It’s easier than finding a specific root but it’s also less granular to make a decision about which one(s) you install or not. ...")`
+`("... Use the mozroots.exe tool (included in Mono 1.1.10 and later) to download and install all Mozilla’s root certificates (i.e. the ones used in FireFox and other Mozilla’s softwares). It’s easier than finding a specific root but it’s also less granular to make a decision about which one(s) you install or not. ...")`  
+  
+***
+  
+* **Problem**: (Linux) KSP MA don't show the KSP folder of my steam installation.  
+**Solution**: Create a link of the hidden folder. Via terminal with `ln -s ~/.local/share/Steam/steamapps/common/Kerbal\ Space\ Program/ ~/KSP`. That sould create a link in your home folder called KSP to the steam kerbal space program folder.
